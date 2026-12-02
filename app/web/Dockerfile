@@ -6,7 +6,7 @@
 # Bases pinned by digest per ENGINEERING-RULES.md rule 2 — tags move, digests do not.
 # 1.31-alpine: the 1.27/1.29 lines still carry fixable HIGH CVEs in musl,
 # zlib, and nghttp2 that the trivy gate rejects.
-ARG NGINX_IMAGE=nginxinc/nginx-unprivileged:1.31-alpine@sha256:6a23acdfca2b9cfbcec61419e3f1426bcbedb91362f2f19306a8567423bb4612
+ARG NGINX_IMAGE=nginxinc/nginx-unprivileged:1.31-alpine@sha256:b5047b9b76845eac124358373c6852377c52e4b05834a47647e955dd91cb8f1e
 
 FROM ${NGINX_IMAGE} AS build
 
